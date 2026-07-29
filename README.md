@@ -230,10 +230,4 @@ scikit-image
 
 ---
 
-# 👩‍💻 Author
 
-B.Sanjana
-
-B.Tech Computer Science Engineering
-
-Aspiring Software Engineer | Machine Learning Enthusiast
